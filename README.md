@@ -4,6 +4,15 @@ Offline translator Flutter app with an on-device GGUF language model.
 
 ## Model Release Workflow
 
+If you already have a new `model.gguf`, use the GGUF upload helper:
+
+```bash
+scripts/upload_gguf_model.sh /path/to/model.gguf v2
+```
+
+This creates or updates the GitHub release asset and then updates
+`model_manifest.json`.
+
 If you have a new trained Hugging Face model, keep the full model directory
 together. A standalone `model.safetensors` file is not enough; the GGUF
 converter also needs files such as `config.json` and `tokenizer.json` or
