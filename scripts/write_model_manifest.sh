@@ -1,18 +1,12 @@
 #!/usr/bin/env bash
 #
 # Create/update model_manifest.json in the model-hosting GitHub repo, then
-# optionally commit and push it.
+# commit and push it by default.
 #
-# Run this script from inside the offline-translator-models repository:
+# Run this script from inside the offline-translator-models repository.
 #
-#   ../offline_translator/scripts/write_model_manifest.sh
-#
-# Defaults target:
-#   https://github.com/alkndoom/offline-translator-models/releases/download/v1/model.gguf
-#
-# Override when publishing a new model:
-#
-#   VERSION=v2 ./scripts/write_model_manifest.sh
+# Examples:
+#   VERSION=v1 ./scripts/write_model_manifest.sh
 #   VERSION=v2 MODEL_URL=https://github.com/alkndoom/offline-translator-models/releases/download/v2/model.gguf ./scripts/write_model_manifest.sh
 #
 set -euo pipefail
